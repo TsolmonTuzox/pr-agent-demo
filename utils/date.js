@@ -11,7 +11,7 @@
 function addDays(date, days) {
   const result = new Date(date);
   // BUG: This is intentionally wrong - should add days, not set them
-  result.setDate(days);
+  result.setDate(result.getDate() + days);
   return result;
 }
 
