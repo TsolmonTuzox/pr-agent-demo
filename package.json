@@ -4,16 +4,9 @@
   "description": "Demo repository for autonomous PR Agent",
   "main": "index.js",
   "scripts": {
-    "test": "jest"
+    "test": "node tests/run-tests.js"
   },
   "keywords": ["demo", "pr-agent"],
   "author": "Tsolmon",
-  "license": "MIT",
-  "devDependencies": {
-    "@types/jest": "^29.0.0",
-    "@types/node": "^20.0.0",
-    "jest": "^29.0.0",
-    "ts-jest": "^29.0.0",
-    "typescript": "^5.0.0"
-  }
+  "license": "MIT"
 }
